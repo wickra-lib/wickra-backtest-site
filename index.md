@@ -4,12 +4,14 @@ title: Wickra Backtest — backtest and live are byte-identical
 titleTemplate: false
 
 hero:
-  name: "Wickra Backtest"
+  name: "Wickra Backtest "
   text: "Backtest and live — byte-identical."
   tagline: "A streaming-native, event-driven backtester on the Wickra core. A strategy is a JSON spec, not code, so a backtest and a live run over the same spec produce identical signals — across ten languages."
   image:
     src: /wickra-mark.svg
     alt: Wickra Backtest
+    width: 320
+    height: 320
   actions:
     - theme: brand
       text: View on GitHub
