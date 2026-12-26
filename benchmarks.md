@@ -3,13 +3,7 @@ title: Benchmarks
 description: "The engine is event-driven and O(1) per bar — indicators update in constant time (the same wickra-core kernels that power live Wickra), so backtest time scales linearly with…"
 ---
 
-# Benchmarks
-
-::: tip Looking for the indicator library's numbers?
-This page is about Wickra Backtest. Wickra's own indicator benchmarks — the
-comparison against TA-Lib, talipp, pandas-ta and the other Rust TA crates —
-live at [wickra.org](https://wickra.org/benchmarks).
-:::
+# Wickra Backtest benchmarks
 
 The engine is event-driven and **O(1) per bar** — indicators update in constant
 time (the same `wickra-core` kernels that power live Wickra), so backtest time
@@ -171,5 +165,3 @@ two complete.
 Run the harness on your own
 hardware rather than trusting a quoted figure — libraries that are not installed
 are skipped, so the script always produces output.
-
-The numbers above are the ones in the repository's [`BENCHMARKS.md`](https://github.com/wickra-lib/wickra-backtest/blob/main/BENCHMARKS.md), measured with the commands it names.

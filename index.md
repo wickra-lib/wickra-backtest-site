@@ -126,8 +126,8 @@ byte-for-byte in every language.
 
 ## Install
 
-The same engine from every language — native Rust, Python, Node.js and WASM, plus a C
-ABI for C, C++, C#, Go, Java and R.
+Pick a language: Rust, Python, Node.js and WASM have packages of their own; C, C++, C#, Go,
+Java and R run the backtest through the C ABI.
 
 <InstallTabs :tabs="installTabs" />
 
@@ -146,6 +146,14 @@ are the same O(1) kernels that
 [`wickra-exchange`](https://github.com/wickra-lib/wickra-exchange) trades on, so a
 backtest reasons over exactly the numbers a live strategy would see.
 
-> Wickra Backtest is a software library, not a trading system, and gives no financial
-> advice — backtest results are deterministic transforms of the input data and do not
-> predict future returns. Use it at your own risk.
+## What the indicator registry carries
+
+A spec names its indicators by the names in the backtest registry. The registry takes
+every core indicator a strategy can read as a number on each bar, and leaves out the few
+whose output is a table or optional — time-of-day profiles, the footprint, Ichimoku,
+Williams fractals. Those are used through `wickra-core` directly. The screener, the
+feature store, the genome and the strategy search resolve their indicators through this
+same registry.
+
+> A backtest report is a deterministic transform of its input data and does not predict
+> future returns. The [Wickra disclaimer](https://wickra.org/about#disclaimer) applies.
