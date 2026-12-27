@@ -4,13 +4,12 @@ A `wasm-bindgen` build that runs a full backtest in the browser — no backend, 
 upload. The same `run` signature and byte-identical reports as the native bindings.
 
 ```bash
-npm install wickra-backtest-wasm
+npm install wickra-backtest-wasm    # a build for bundlers, ready on import
+# without a bundler, from the repository: wasm-pack build bindings/wasm --target web
 ```
 
 ```javascript
-import init, { run } from 'wickra-backtest-wasm'
-
-await init()
+import { run } from 'wickra-backtest-wasm'
 
 const spec = JSON.stringify({
   symbol: 'BTCUSDT', timeframe: '1h',
