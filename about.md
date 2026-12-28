@@ -29,13 +29,13 @@ C, C++, C#, Go, Java and R.
 
 ## Open source
 
-Released under the **MIT OR Apache-2.0** license — permissive, OSI-approved, free for
-any use including commercial. Source, issues and releases on
-[GitHub](https://github.com/wickra-lib/wickra-backtest).
+The [repository](https://github.com/wickra-lib/wickra-backtest) holds the engine core,
+the CSV / Parquet / JSONL loaders and the `wkbt` command line as separate crates.
+License: [MIT](https://github.com/wickra-lib/wickra-backtest/blob/main/LICENSE-MIT) or
+[Apache-2.0](https://github.com/wickra-lib/wickra-backtest/blob/main/LICENSE-APACHE).
 
 ## Disclaimer
 
-Wickra Backtest is a software library, **not** a trading system, and is provided
-**as-is with no warranty**. Backtest results are deterministic transforms of the input
-data; they are not financial advice and do not predict future returns. Use it at your
-own risk.
+A backtest report says what a spec would have done on the bars it was given, after the
+costs the spec models — nothing about the bars that come next.
+The [Wickra disclaimer](https://wickra.org/about#disclaimer) applies.
